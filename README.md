@@ -1,68 +1,75 @@
-# Hi, I'm Shristi Keshri 👋
+# Hi, I'm Shristi Keshri
 
-Computer Science graduate with interests in **AI/ML, computer vision, and applied software engineering**.  
-I enjoy building practical systems that combine strong fundamentals with real-world usability.
+**Software Engineer | Backend & Full-Stack Development | Applied AI**
 
-## Currently
-- Building HireHub (full-stack + AI/ML)
-- Practicing Data Structures & Algorithms on LeetCode
+I'm a Computer Science graduate from **The Ohio State University** and an incoming **M.Eng. in Computer Science student at the University of Cincinnati (Class of 2028)**.
 
-🔗 https://leetcode.com/skeshri23
+I enjoy building practical software products, designing backend systems, working with data, and exploring how AI can make applications more useful. I'm currently strengthening my software engineering fundamentals while building projects across backend development, full-stack applications, and applied AI.
+
+### What I'm interested in
+- Backend Engineering & API Development
+- Full-Stack Software Development
+- Applied AI & Machine Learning
+- Data-driven Applications
+
+### Tech Stack
+
+**Languages**
+
+Python · Java · JavaScript · TypeScript · SQL
+
+**Backend & Databases**
+
+FastAPI · Flask · REST APIs · PostgreSQL · SQLAlchemy
+
+**Frontend & Tools**
+
+React · Git · GitHub · Docker
+
+**AI & Machine Learning**
+
+OpenCV · MediaPipe · FAISS · BM25 · Scikit-learn · LangChain
+
+### Featured Projects
+
+**FundLens — Mutual Fund Analytics Platform**
+
+A mutual fund analytics application focused on historical NAV data, financial metrics, and investment insights.
+
+- Implemented the application end-to-end as part of a collaborative project.
+- Developed backend functionality using FastAPI, PostgreSQL, and SQLAlchemy.
+- Worked on financial data processing and analytics.
+
+**HireHub — AI-Powered Job Matching Platform**
+
+A job discovery and matching platform designed to help candidates find relevant opportunities.
+
+- Contributed to the collaborative project by developing the frontend.
+- Worked with React, TypeScript, and frontend-backend integration.
+- Exploring AI-powered resume and job-matching workflows.
+
+**BioKey — Iris-Based Biometric Authentication**
+
+An iris recognition and biometric authentication project built independently with Claude as a coding assistant.
+
+- Used OpenCV and MediaPipe for image processing and iris detection.
+- Implemented iris feature comparison and threshold-based matching.
+- Integrated the functionality into a Flask API.
+
+### Currently Working On
+- Strengthening Data Structures & Algorithms using Java.
+- Improving backend development skills with Python and FastAPI.
+- Building and improving real-world software projects.
+- Exploring practical applications of AI in software products.
+
+### Let's Connect
+
+I'm always interested in connecting with people working in software engineering, backend development, full-stack engineering, and applied AI.
+
+- **LinkedIn:** [Add your LinkedIn URL]
+- **Portfolio:** [Add your portfolio URL]
+- **Email:** [Add your professional email]
+
 ---
 
-## 🔧 Technical Skills
-
-**Languages**  
-Python, Java, C, C++, JavaScript, SQL
-
-**AI / Machine Learning**  
-NumPy, Pandas, Scikit-learn, OpenCV, MediaPipe
-
-**Web & Backend**  
-React, Flask, PostgreSQL, Supabase, HTML, CSS
-
-**Tools & Systems**  
-Git, GitHub, Linux, Docker, VS Code
-
-
----
-
-## 📌 Selected Projects
-
-**Iris Recognition for Keyless Car Unlocking**  
-Real-time biometric authentication system using computer vision.  
-*Python, OpenCV, MediaPipe*  
-➡️ https://github.com/skeshri23/Iris-Recognition
-
-**Logistic Regression & Perceptron (From Scratch)**  
-Implemented core ML algorithms without external ML libraries to strengthen fundamentals.  
-*Python, NumPy*  
-➡️ https://github.com/skeshri23/LogisticRegression_Perceptron
-
-**Naive Bayes Sentiment Classifier**  
-Twitter sentiment analysis system with improved classification accuracy.  
-*Python, NLP*  
-➡️ https://github.com/skeshri23/NaiveBayes-Sentiment
-
-**PLAN Interpreter**  
-Scheme-like interpreter built from scratch, focusing on parsing and evaluation.  
-*Python*  
-➡️ https://github.com/skeshri23/PLAN-Interpreter
-
-**Set Game (Web Application)**  
-Interactive card game with scoring logic and real-time UI updates.  
-*JavaScript, HTML, CSS*  
-➡️ https://github.com/skeshri23/Set-Game
-
----
-
-## 🎯 Current Focus
-- Strengthening data structures and core CS concepts  
-- Preparing for software and ML engineering roles  
-- Building clean, well-documented project repositories  
-
----
-
-## 🔗 Connect
-- LinkedIn: https://www.linkedin.com/in/shristikeshri2110  
-- Portfolio: https://skeshri23.github.io/Portfolio/
+*Always learning, building, and improving — one project at a time.*
